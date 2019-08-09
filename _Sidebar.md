@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Handoff] (Handoff-Document)
+[Handoff](Handoff-Document)
 
 ##### Logic & Implementation
 * [Canvas Visuals & Animation](Canvas-Visuals-&-Animation)
