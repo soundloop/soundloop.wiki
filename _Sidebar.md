@@ -1,6 +1,5 @@
-[Home](Home)
+## [Home](Home)
 
----
 
 [Handoff](Handoff-Document)
 
