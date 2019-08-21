@@ -4,7 +4,7 @@ We've documented the React code in-line, and have formed a wiki on Github for fu
 
 Things we didn't get to but wish we could have:
 - Transcribing the JSON file of the Soundloop into Gibber code to display in the terminal.
-- Chords, where when someone places a note on top of an already placed on, it forms a group of notes. (Mockup in resources folder).
+- Chords, where when someone places a note on top of an already placed on, it forms a group of notes. (timeline_linear_demo).
 - An animation for the tone when it hits the cord.
 - Linear sequence to play alongside the loop (shown in video demo)
 - Timeline in bottom nav showing a simplified version of the overall song, and where current play is at. 
