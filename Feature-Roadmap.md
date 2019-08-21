@@ -1,10 +1,14 @@
 ## Terminal
-### Translation 
+### Scripting
+* Create interface for inline commands and custom scripts
+
+![terminal1](https://raw.githubusercontent.com/soundloop/soundloop/master/references/soundloop_terminal-01.png)
+### Translation (Gibber Generator)
 * Display Gibber code that is equivalent to the SoundLoop within the canvas.
 * Copy to clipboard button and functionality
 * Paste Gibber code to make equivalent SoundLoop
-### Scripting
-* Create interface for inline commands and custom scripts
+
+![terminal2](https://raw.githubusercontent.com/soundloop/soundloop/master/references/soundloop_terminal-02.png)
 
 ## Effects
 * Animation refinements to the cord
