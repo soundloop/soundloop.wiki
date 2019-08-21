@@ -8,5 +8,6 @@ Soundloop uses the font [Relevant](https://www.binnenland.ch/font/about/Relevant
 
  ## Color
 For notes, Soundloop pulls from [Material UI colors](https://material-ui.com/customization/color/#color)
+
 Primary color purple: #692d55
 Secondary color beige: #fff9f3
